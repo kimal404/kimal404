@@ -1,18 +1,14 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1a1b27,100:7aa2f7&height=190&section=header&text=Kimal&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Android%20System%20Tweaks%20%E2%80%A2%20Rust%20%E2%80%A2%20Kotlin&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Kimal Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1a1b27,100:7aa2f7&height=160&section=header&text=kimal404&fontSize=44&fontColor=ffffff&fontAlignY=40&animation=fadeIn" width="100%" alt="kimal404" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=3200&pause=1000&color=7AA2F7&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Kimal+%F0%9F%91%8B;Building+Android+Performance+Daemons+in+Rust;Crafting+Material+3+Apps+in+Kotlin+%26+Compose" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=460&lines=Android+%C2%B7+Rust+%C2%B7+Kotlin;LuminaTweaks" alt="Typing SVG" />
 </div>
-
-<p align="center">
-  Building low-level Android performance daemons in <b>Rust</b> and clean Material 3 root manager apps in <b>Kotlin &amp; Jetpack Compose</b>.
-</p>
 
 <br/>
 
-### Featured Project
+### Featured
 
 <div align="center">
   <a href="https://github.com/kimal404/LuminaTweaks">
@@ -22,7 +18,7 @@
 
 <br/>
 
-### Tech Stack
+### Stack
 
 <div align="center">
   <img src="https://img.shields.io/badge/Rust-1a1b27?style=for-the-badge&logo=rust&logoColor=F74C00" alt="Rust" />
@@ -34,15 +30,11 @@
 
 <br/>
 
-### GitHub Stats
+### Stats
 
 <div align="center">
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kimal404&theme=tokyonight" alt="Kimal GitHub Stats" />
-  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kimal404&theme=tokyonight" alt="Top Languages" />
-</div>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=kimal404&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=kimal404&theme=tokyonight" alt="Stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=kimal404&theme=tokyonight" alt="Languages" />
 </div>
 
 <div align="center">
@@ -55,10 +47,10 @@
 
 <div align="center">
   <a href="https://t.me/LuminaArchID">
-    <img src="https://img.shields.io/badge/Telegram%20Channel-1a1b27?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram Channel" />
+    <img src="https://img.shields.io/badge/Telegram-1a1b27?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram" />
   </a>
   <a href="https://t.me/LuminaChatID">
-    <img src="https://img.shields.io/badge/Telegram%20Group-1a1b27?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram Group" />
+    <img src="https://img.shields.io/badge/Community-1a1b27?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Community" />
   </a>
   <a href="https://github.com/kimal404">
     <img src="https://img.shields.io/badge/GitHub-1a1b27?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" />
@@ -66,5 +58,5 @@
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,45:1a1b27,100:0d1117&height=100&section=footer" width="100%" alt="Footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7aa2f7,45:1a1b27,100:0d1117&height=90&section=footer" width="100%" alt="Footer" />
 </div>
